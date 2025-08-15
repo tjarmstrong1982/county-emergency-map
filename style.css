@@ -1,0 +1,9 @@
+/* Additional styles for the emergency contacts map */
+/* The majority of styling is defined in index.html. This file can be used for
+ * future customizations. Currently kept minimal. */
+
+/* Example: highlight the info panel title */
+#info-panel h2 {
+  color: #2a5762;
+  font-weight: 600;
+}

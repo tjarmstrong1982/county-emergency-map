@@ -1,0 +1,596 @@
+[
+  {
+    "state": "Alabama",
+    "county": "Autauga",
+    "ema_website": "https://www.autaugaco.org/Default.asp?ID=160&pg=EMA",
+    "ema_phone": "(334) 361-3758",
+    "sheriff_phone": "(334) 361-2500",
+    "largest_pd": "Prattville",
+    "pd_phone": "(334) 361-9911"
+  },
+  {
+    "state": "Alabama",
+    "county": "Baldwin",
+    "ema_website": "https://www.baldwincountyal.gov/departments/emergency-management-agency/contact-us",
+    "ema_phone": "(251) 972-6807",
+    "sheriff_phone": "(251) 937-0202",
+    "largest_pd": "Bay Minette",
+    "pd_phone": "(251) 580-2559"
+  },
+  {
+    "state": "Alabama",
+    "county": "Barbour",
+    "ema_website": "ema.alabama.gov",
+    "ema_phone": "(334) 688-1387",
+    "sheriff_phone": "(334) 775-3434",
+    "largest_pd": "Clayton",
+    "pd_phone": "(334) 775-8011"
+  },
+  {
+    "state": "Alabama",
+    "county": "Bibb",
+    "ema_website": "https://bibbal.com/emergency-management-agency/",
+    "ema_phone": "(205) 926-3113",
+    "sheriff_phone": "(205) 926-4683",
+    "largest_pd": "Centreville",
+    "pd_phone": "(205) 926-5052"
+  },
+  {
+    "state": "Alabama",
+    "county": "Blount",
+    "ema_website": "https://blountcountyal.gov/departments-services/emergency-management-agency/",
+    "ema_phone": "(205) 973-0578",
+    "sheriff_phone": "(205) 625-4127",
+    "largest_pd": "Oneonta",
+    "pd_phone": "(205) 625-4351"
+  },
+  {
+    "state": "Alabama",
+    "county": "Bullock",
+    "ema_website": "ema.alabama.gov",
+    "ema_phone": "(334) 738-0321",
+    "sheriff_phone": "(334) 738-2670",
+    "largest_pd": "Union Springs",
+    "pd_phone": "(334) 738-3131"
+  },
+  {
+    "state": "Alabama",
+    "county": "Butler",
+    "ema_website": "https://www.butlercogov.com/ema",
+    "ema_phone": "(334) 382-7911",
+    "sheriff_phone": "(334) 382-6521",
+    "largest_pd": "Greenville",
+    "pd_phone": "(334) 382-7461"
+  },
+  {
+    "state": "Alabama",
+    "county": "Calhoun",
+    "ema_website": "https://www.calhounema.org/",
+    "ema_phone": "(256) 435-0540",
+    "sheriff_phone": "(256) 237-2399",
+    "largest_pd": "Anniston",
+    "pd_phone": "(256) 238-1800"
+  },
+  {
+    "state": "Alabama",
+    "county": "Chambers",
+    "ema_website": "https://chamberscounty911.org/contact-information",
+    "ema_phone": "(334) 576-0911",
+    "sheriff_phone": "(334) 864-4333",
+    "largest_pd": "Lafayette",
+    "pd_phone": "(334) 864-2211"
+  },
+  {
+    "state": "Alabama",
+    "county": "Cherokee",
+    "ema_website": "https://cherokeecounty-al.gov/ema/",
+    "ema_phone": "(256) 927-3367",
+    "sheriff_phone": "(256) 927-3939",
+    "largest_pd": "Centre",
+    "pd_phone": "(256) 927-3661"
+  },
+  {
+    "state": "Alabama",
+    "county": "Chilton",
+    "ema_website": "https://chiltoncounty.org/ema/",
+    "ema_phone": "(205) 755-0900",
+    "sheriff_phone": "(205) 755-2511",
+    "largest_pd": "Clanton",
+    "pd_phone": "(205) 755-1194"
+  },
+  {
+    "state": "Alabama",
+    "county": "Choctaw",
+    "ema_website": "https://www.choctawcountyal.org/emergency-management/",
+    "ema_phone": "(205) 459-2153",
+    "sheriff_phone": "(205) 459-2166",
+    "largest_pd": "Butler",
+    "pd_phone": "(205) 459-3794"
+  },
+  {
+    "state": "Alabama",
+    "county": "Clarke",
+    "ema_website": "No official site",
+    "ema_phone": "N/A",
+    "sheriff_phone": "(334) 275-3773",
+    "largest_pd": "Grove Hill",
+    "pd_phone": "(334) 275-3112"
+  },
+  {
+    "state": "Alabama",
+    "county": "Clay",
+    "ema_website": "http://www.cboymedia.com/work/aema/clay/index.html",
+    "ema_phone": "(256) 396-5886",
+    "sheriff_phone": "(256) 354-2176",
+    "largest_pd": "Ashland",
+    "pd_phone": "(256) 354-2122"
+  },
+  {
+    "state": "Alabama",
+    "county": "Cleburne",
+    "ema_website": "No official site",
+    "ema_phone": "(256) 463-4281",
+    "sheriff_phone": "(256) 463-8911",
+    "largest_pd": "Heflin",
+    "pd_phone": "(256) 463-2292"
+  },
+  {
+    "state": "Alabama",
+    "county": "Coffee",
+    "ema_website": "https://coffeecounty.us/241/About-EMA",
+    "ema_phone": "(334) 894-5415",
+    "sheriff_phone": "(334) 894-0204",
+    "largest_pd": "Elba",
+    "pd_phone": "(334) 897-2555"
+  },
+  {
+    "state": "Alabama",
+    "county": "Colbert",
+    "ema_website": "https://www.colbertcounty.org/ema/",
+    "ema_phone": "(256) 386-8558",
+    "sheriff_phone": "(256) 383-0741",
+    "largest_pd": "Tuscumbia",
+    "pd_phone": "(256) 383-3121"
+  },
+  {
+    "state": "Alabama",
+    "county": "Conecuh",
+    "ema_website": "No official site",
+    "ema_phone": "N/A",
+    "sheriff_phone": "(251) 578-1260",
+    "largest_pd": "Evergreen",
+    "pd_phone": "(334) 578-1111"
+  },
+  {
+    "state": "Alabama",
+    "county": "Coosa",
+    "ema_website": "https://www.coosacountyal.com/emergency-management",
+    "ema_phone": "(256) 935-9484",
+    "sheriff_phone": "(256) 391-2080",
+    "largest_pd": "Rockford",
+    "pd_phone": "(256) 377-2211 or (256) 377-4922"
+  },
+  {
+    "state": "Alabama",
+    "county": "Covington",
+    "ema_website": "https://www.covingtoncountyal.gov/176/Emergency-Management",
+    "ema_phone": "(334) 428-2670",
+    "sheriff_phone": "(334) 427-4911",
+    "largest_pd": "Andalusia",
+    "pd_phone": "(334) 222-1155"
+  },
+  {
+    "state": "Alabama",
+    "county": "Crenshaw",
+    "ema_website": "No official site",
+    "ema_phone": "(334) 335-4538",
+    "sheriff_phone": "(334) 335-6568",
+    "largest_pd": "Luverne",
+    "pd_phone": "(334) 335-3335"
+  },
+  {
+    "state": "Alabama",
+    "county": "Cullman",
+    "ema_website": "ema.alabama.gov",
+    "ema_phone": "(256) 739-5410",
+    "sheriff_phone": "(256) 734-0342",
+    "largest_pd": "Cullman",
+    "pd_phone": "(256) 734-1434"
+  },
+  {
+    "state": "Alabama",
+    "county": "Dale",
+    "ema_website": "ema.alabama.gov",
+    "ema_phone": "(334) 774-2214",
+    "sheriff_phone": "(334) 774-2335",
+    "largest_pd": "Ozark",
+    "pd_phone": "(334) 774-5111"
+  },
+  {
+    "state": "Alabama",
+    "county": "Dallas",
+    "ema_website": "http://www.dallascounty-al.org/secondary.aspx?pageID=12",
+    "ema_phone": "(334) 874-2515",
+    "sheriff_phone": "(334) 874-2578",
+    "largest_pd": "Selma",
+    "pd_phone": "(334) 876-1220"
+  },
+  {
+    "state": "Alabama",
+    "county": "De Kalb",
+    "ema_website": "https://www.dchsema.us/home",
+    "ema_phone": "(256) 845-8569",
+    "sheriff_phone": "(256) 845-8561",
+    "largest_pd": "Fort Payne",
+    "pd_phone": "(256) 845-1414"
+  },
+  {
+    "state": "Alabama",
+    "county": "Elmore",
+    "ema_website": "elmorecoema.com",
+    "ema_phone": "(334) 567-6451",
+    "sheriff_phone": "(334) 567-5227",
+    "largest_pd": "Wetumpka",
+    "pd_phone": "(334) 567-5321"
+  },
+  {
+    "state": "Alabama",
+    "county": "Escambia",
+    "ema_website": "No official site",
+    "ema_phone": "N/A",
+    "sheriff_phone": "(251) 809-0741",
+    "largest_pd": "Brewton",
+    "pd_phone": "(334) 867-3212"
+  },
+  {
+    "state": "Alabama",
+    "county": "Etowah",
+    "ema_website": "http://www.gecema.com/",
+    "ema_phone": "(256) 549-4575",
+    "sheriff_phone": "(256) 546-2825",
+    "largest_pd": "Gadsden",
+    "pd_phone": "(256) 549-4500"
+  },
+  {
+    "state": "Alabama",
+    "county": "Fayette",
+    "ema_website": "https://www.fayetteco.net/Default.asp?ID=470&pg=EMA",
+    "ema_phone": "(205) 904-8276",
+    "sheriff_phone": "(205) 932-3205",
+    "largest_pd": "Fayette",
+    "pd_phone": "(205) 932-5312"
+  },
+  {
+    "state": "Alabama",
+    "county": "Franklin",
+    "ema_website": "No official site",
+    "ema_phone": "(256) 332-8890",
+    "sheriff_phone": "(256) 332-8811",
+    "largest_pd": "Russellville",
+    "pd_phone": "(256) 332-2230"
+  },
+  {
+    "state": "Alabama",
+    "county": "Geneva",
+    "ema_website": "https://genevacountyal.gov/ema/",
+    "ema_phone": "(334) 684-5677",
+    "sheriff_phone": "(334) 684-5660",
+    "largest_pd": "Geneva",
+    "pd_phone": "(334) 684-2777"
+  },
+  {
+    "state": "Alabama",
+    "county": "Greene",
+    "ema_website": "No official site",
+    "ema_phone": "N/A",
+    "sheriff_phone": "(205) 372-1911",
+    "largest_pd": "Eutaw",
+    "pd_phone": "(205) 372-4334"
+  },
+  {
+    "state": "Alabama",
+    "county": "Hale",
+    "ema_website": "https://www.halecountyal.gov/emergency-management",
+    "ema_phone": "(334) 624-8160",
+    "sheriff_phone": "(334) 624-3081",
+    "largest_pd": "Greensboro",
+    "pd_phone": "(334) 624-3902"
+  },
+  {
+    "state": "Alabama",
+    "county": "Henry",
+    "ema_website": "https://www.henrycountyal.com/ema",
+    "ema_phone": "(334) 585-6702",
+    "sheriff_phone": "(334) 585-3131",
+    "largest_pd": "Abbeville",
+    "pd_phone": "(334) 585-2221"
+  },
+  {
+    "state": "Alabama",
+    "county": "Houston",
+    "ema_website": "https://dothanhoustoncountyema.org/contact-us/",
+    "ema_phone": "(334) 794-9720",
+    "sheriff_phone": "(334) 677-4808",
+    "largest_pd": "Dothan",
+    "pd_phone": "(334) 615-3000"
+  },
+  {
+    "state": "Alabama",
+    "county": "Jackson",
+    "ema_website": "https://jacksoncountyal.gov/241/EMA",
+    "ema_phone": "(256) 574-9344",
+    "sheriff_phone": "(256) 574-2610",
+    "largest_pd": "Scottsboro",
+    "pd_phone": "(256) 574-3333"
+  },
+  {
+    "state": "Alabama",
+    "county": "Jefferson",
+    "ema_website": "https://www.jeffcoema.org/27/Jefferson-County-EMA",
+    "ema_phone": "(205) 254-2039",
+    "sheriff_phone": "(205) 325-5700",
+    "largest_pd": "Birmingham",
+    "pd_phone": "(205) 328-9311"
+  },
+  {
+    "state": "Alabama",
+    "county": "Lamar",
+    "ema_website": "https://lamarcountyal.gov/ema/",
+    "ema_phone": "(205) 454-8208",
+    "sheriff_phone": "(205) 695-7470",
+    "largest_pd": "Vernon",
+    "pd_phone": "(205) 695-7022"
+  },
+  {
+    "state": "Alabama",
+    "county": "Lauderdale",
+    "ema_website": "http://www.florencelauderdaleema.org/EMA/Contact/index.html",
+    "ema_phone": "(256) 760-6363",
+    "sheriff_phone": "(256) 760-5757",
+    "largest_pd": "Florence",
+    "pd_phone": "(256) 760-6500"
+  },
+  {
+    "state": "Alabama",
+    "county": "Lawrence",
+    "ema_website": "http://www.lawrencecountyal.org/ema.html",
+    "ema_phone": "(256) 974-7641",
+    "sheriff_phone": "(256) 974-9291",
+    "largest_pd": "Moulton",
+    "pd_phone": "(256) 974-3961"
+  },
+  {
+    "state": "Alabama",
+    "county": "Lee",
+    "ema_website": "https://www.leecoema.com/about_your_ema/index.php",
+    "ema_phone": "(334) 749-8161",
+    "sheriff_phone": "(334) 737-7022",
+    "largest_pd": "Opelika",
+    "pd_phone": "(334) 705-5200"
+  },
+  {
+    "state": "Alabama",
+    "county": "Limestone",
+    "ema_website": "https://limestonecountyema-al.gov/contact/",
+    "ema_phone": "(256) 232-2631",
+    "sheriff_phone": "(256) 232-0111",
+    "largest_pd": "Athens",
+    "pd_phone": "(256) 233-8700"
+  },
+  {
+    "state": "Alabama",
+    "county": "Lowndes",
+    "ema_website": "No official site",
+    "ema_phone": "(334) 548-2324",
+    "sheriff_phone": "(334) 548-2151",
+    "largest_pd": "Hayneville",
+    "pd_phone": "(334) 548-2128"
+  },
+  {
+    "state": "Alabama",
+    "county": "Macon",
+    "ema_website": "https://maconalabama.com/services/emergency_management_agency.php",
+    "ema_phone": "(334) 724-2626",
+    "sheriff_phone": "(334) 727-2500",
+    "largest_pd": "Tuskegee",
+    "pd_phone": "(334) 727-0200"
+  },
+  {
+    "state": "Alabama",
+    "county": "Madison",
+    "ema_website": "https://madisoncountyalema.gov/contact-us/",
+    "ema_phone": "(256) 427-5130",
+    "sheriff_phone": "(256) 722-7190",
+    "largest_pd": "Huntsville",
+    "pd_phone": "(256) 722-7100"
+  },
+  {
+    "state": "Alabama",
+    "county": "Marengo",
+    "ema_website": "No official site",
+    "ema_phone": "(334) 295-8870",
+    "sheriff_phone": "(334) 295-4208",
+    "largest_pd": "Linden",
+    "pd_phone": "Sheriff's Office handles"
+  },
+  {
+    "state": "Alabama",
+    "county": "Marion",
+    "ema_website": "http://www.marioncert.org/contact/index.htm",
+    "ema_phone": "(205) 921-4555",
+    "sheriff_phone": "(205) 921-2101",
+    "largest_pd": "Hamilton",
+    "pd_phone": "(205) 921-7424"
+  },
+  {
+    "state": "Alabama",
+    "county": "Marshall",
+    "ema_website": "www.marshallcoema.org/",
+    "ema_phone": "(256) 571-7329",
+    "sheriff_phone": "(256) 931-3911",
+    "largest_pd": "Guntersville",
+    "pd_phone": "(256) 571-7571"
+  },
+  {
+    "state": "Alabama",
+    "county": "Mobile",
+    "ema_website": "https://mobilecountyema.gov/contact-us/",
+    "ema_phone": "(251) 460-8000",
+    "sheriff_phone": "(251) 574-8633",
+    "largest_pd": "Mobile",
+    "pd_phone": "(251) 208-7211"
+  },
+  {
+    "state": "Alabama",
+    "county": "Monroe",
+    "ema_website": "No official site",
+    "ema_phone": "(251) 743-4107",
+    "sheriff_phone": "(251) 575-2963",
+    "largest_pd": "Monroeville",
+    "pd_phone": "(334) 575-5518"
+  },
+  {
+    "state": "Alabama",
+    "county": "Montgomery",
+    "ema_website": "https://www.mc-ala.org/services/emergency-management-agency-391",
+    "ema_phone": "(334) 625-2339",
+    "sheriff_phone": "(334) 832-4980",
+    "largest_pd": "Montgomery",
+    "pd_phone": "(334) 241-2651"
+  },
+  {
+    "state": "Alabama",
+    "county": "Morgan",
+    "ema_website": "https://www.morgancoema.com/contact",
+    "ema_phone": "(256) 351-4620",
+    "sheriff_phone": "(256) 350-4613",
+    "largest_pd": "Decatur",
+    "pd_phone": "(256) 341-4600"
+  },
+  {
+    "state": "Alabama",
+    "county": "Pickens",
+    "ema_website": "https://www.pickenscountyal.com/living-visiting-pickens-county-2/public-services/",
+    "ema_phone": "(205) 367-2009",
+    "sheriff_phone": "(205) 367-9804",
+    "largest_pd": "Carrollton",
+    "pd_phone": "Sheriff's Office handles"
+  },
+  {
+    "state": "Alabama",
+    "county": "Pike",
+    "ema_website": "No official site",
+    "ema_phone": "(334) 566-8272",
+    "sheriff_phone": "(334) 566-0500",
+    "largest_pd": "Troy",
+    "pd_phone": "(334) 566-0500"
+  },
+  {
+    "state": "Alabama",
+    "county": "Randolph",
+    "ema_website": "No official site",
+    "ema_phone": "(256) 357-0014",
+    "sheriff_phone": "(256) 357-4545",
+    "largest_pd": "Wedowee",
+    "pd_phone": "(256) 357-2121"
+  },
+  {
+    "state": "Alabama",
+    "county": "Russell",
+    "ema_website": "No official site",
+    "ema_phone": "N/A",
+    "sheriff_phone": "(334) 298-6535",
+    "largest_pd": "Phenix City",
+    "pd_phone": "(334) 298-0611"
+  },
+  {
+    "state": "Alabama",
+    "county": "Shelby",
+    "ema_website": "ema.shelbyal.com",
+    "ema_phone": "(205) 669-3999",
+    "sheriff_phone": "(205) 669-4181",
+    "largest_pd": "Columbiana",
+    "pd_phone": "(205) 669-5800"
+  },
+  {
+    "state": "Alabama",
+    "county": "St. Clair",
+    "ema_website": "https://www.stclairco.com/180/Emergency-Management-Agency",
+    "ema_phone": "(205) 884-6800",
+    "sheriff_phone": "(205) 884-3333",
+    "largest_pd": "Ashville",
+    "pd_phone": "(205) 594-4151"
+  },
+  {
+    "state": "Alabama",
+    "county": "Sumter",
+    "ema_website": "No official site",
+    "ema_phone": "(205) 392-2001",
+    "sheriff_phone": "(205) 652-7984",
+    "largest_pd": "Livingston",
+    "pd_phone": "(205) 652-9525"
+  },
+  {
+    "state": "Alabama",
+    "county": "Talladega",
+    "ema_website": "https://www.talladegacountyal.org/departments/emergency_management_agency/index.php",
+    "ema_phone": "(256) 761-2125",
+    "sheriff_phone": "(256) 761-1556",
+    "largest_pd": "Talladega",
+    "pd_phone": "(256) 362-4162"
+  },
+  {
+    "state": "Alabama",
+    "county": "Tallapoosa",
+    "ema_website": "https://tallaco.com/departments/ema/",
+    "ema_phone": "(256) 825-1078",
+    "sheriff_phone": "(256) 825-0746",
+    "largest_pd": "Dadeville",
+    "pd_phone": "(256) 825-6212"
+  },
+  {
+    "state": "Alabama",
+    "county": "Tuscaloosa",
+    "ema_website": "https://www.tuscaloosacountyema.org/contact",
+    "ema_phone": "(205) 349-0150",
+    "sheriff_phone": "(205) 752-0616",
+    "largest_pd": "Tuscaloosa",
+    "pd_phone": "(205) 349-2121"
+  },
+  {
+    "state": "Alabama",
+    "county": "Walker",
+    "ema_website": "ema.alabama.gov",
+    "ema_phone": "(205) 384-7233",
+    "sheriff_phone": "(205) 302-6464",
+    "largest_pd": "Jasper",
+    "pd_phone": "(205) 221-2121"
+  },
+  {
+    "state": "Alabama",
+    "county": "Washington",
+    "ema_website": "https://wcalabama.com/emergency-management/",
+    "ema_phone": "(251) 847-2668",
+    "sheriff_phone": "(334) 847-2202",
+    "largest_pd": "Chatom",
+    "pd_phone": "(251) 847-2117"
+  },
+  {
+    "state": "Alabama",
+    "county": "Wilcox",
+    "ema_website": "No official site",
+    "ema_phone": "(334) 682-4911",
+    "sheriff_phone": "(334) 682-4715",
+    "largest_pd": "Camden",
+    "pd_phone": "(334) 682-4815"
+  },
+  {
+    "state": "Alabama",
+    "county": "Winston",
+    "ema_website": "https://winstonalema.org/",
+    "ema_phone": "(205) 489-2747",
+    "sheriff_phone": "(205) 489-2115",
+    "largest_pd": "Double Springs",
+    "pd_phone": "(205) 489-5447"
+  }
+]

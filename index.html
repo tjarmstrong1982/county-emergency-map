@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>U.S. County Emergency Contacts</title>
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha512-o9gOI2hjQhGs37A6Hc+gkh9xS2u+aAtKxFnIzXC0RYO9/Rpy+C0C4pzEVIcn4sFYdSGNefvLx5FS3FcihZrC5Q=="
+    crossorigin=""
+  />
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+    #map {
+      width: 100%;
+      height: 100vh;
+    }
+    /* Information panel */
+    #info-panel {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      max-width: 300px;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 10px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      z-index: 1000;
+    }
+    #info-panel h2 {
+      margin: 0 0 5px 0;
+      font-size: 1.1em;
+    }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <div id="info-panel">
+    <h2 id="info-title">Emergency Contacts</h2>
+    <div id="info-content">Click on a county to see emergency contact information.</div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha512-VzQtI0H+TgajS55Oprn+b/GOGeMwAxYi2klAXiFyuLT+Pcf/FW4buiGmRYCqGi3ZL6/UAoy30B8jRMHfOyHvlA=="
+    crossorigin=""
+  ></script>
+  <!-- d3 and topojson for converting TopoJSON to GeoJSON -->
+  <script src="https://d3js.org/d3.v6.min.js"></script>
+  <script src="https://unpkg.com/topojson-client@3/dist/topojson-client.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
